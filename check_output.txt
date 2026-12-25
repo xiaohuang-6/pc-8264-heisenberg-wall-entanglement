@@ -1,3 +1,5 @@
 PC-8264 PHYSICS VERIFICATION: PASS
-shards=16 physics_checks_verified=16 manifest_files=18
+shards=16 completed=15 unfinished=1 physics_checks_verified=22 convergence_checks_verified=11 manifest_files=18
+delta1_L34_unfinished: fn=results_7.json.gz L=34 dim=2333606220 complete=false t_last=23 tmax=27 S_vN=1.53215504302373
+delta1_conv_L32_L34: t<=13:5.29e-11 t<=16:6.45e-09 t<=18:3.31e-07 t<=20:1.02e-06 t<=23:4.51e-05
 tamper_tests={'bad_manifest_sha': 'REJECTED', 'perturbed_shard_count': 'REJECTED', 'perturbed_observable': 'REJECTED', 'perturbed_flag': 'REJECTED'}

@@ -1,5 +1,5 @@
 # Verification Log — PC-8264
 
-- Losslessly archived `18` files (`problem.json`, solver source, and `16` non-smoke result shards) using deterministic `gzip -9 -n` (`mtime=0`).
-- Built pure-stdlib `verify.py` checking SHA-256 digests, finiteness, and `16` exact observable checks + `4/4` fail-closed tamper tests.
-- Confirmed byte-identical output across two consecutive runs (`ab28500ee6fe8561087bedc4078d73f94606c729c343df6f4133ffe7325c64dc`).
+- Losslessly archived `18` files (`problem.json`, solver source, and `16` non-smoke result shards: `15` completed `L=20..32` shards and `1` unfinished `L=34` shard `results_7.json.gz` stopped at `t=23` of `tmax=27`) using deterministic `gzip -9 -n` (`mtime=0`). Archived `data/` files remain unmodified.
+- Updated `proof.md`, `README.md`, `summary.json`, and `verify.py` to separate `t_target` from `t_last`, label `results_7.json.gz` as unfinished (`complete=false`, `dim=2333606220`, `S_vN(23)=1.53216`), verify `dim=C(L,L/2)` and conservation laws, and document the `Delta=1` infinite-length convergence window (`t <= 23`, `max |S_32-S_34| = 4.51e-5`) and honest comparison with `arXiv:1905.08756` (Sec. 7.2, Fig. 11).
+- Confirmed byte-identical output across two consecutive runs of `PYTHONDONTWRITEBYTECODE=1 bash verify.sh` (`3e1b7343ab8b6bf6f040a87996d312d0d92c524e1e700351d8414829c9765f15`), `22` observable/metadata checks, `11` convergence-bound checks, and `4/4` fail-closed tamper tests rejected.

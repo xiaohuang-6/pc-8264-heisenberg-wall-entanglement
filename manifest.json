@@ -1,32 +1,12 @@
 {
   "files": {
     "README.md": {
-      "sha256": "277b99cee7d8ebebcbded46764ac4e9a23ded61d82221286aff92e4b97b1bfb3",
-      "bytes": 665
+      "sha256": "3a4070ec0ada3f7b329f59e05483ab9907bcccfda61af89aff92002af4b8fe2f",
+      "bytes": 1365
     },
     "check_output.txt": {
-      "sha256": "ab28500ee6fe8561087bedc4078d73f94606c729c343df6f4133ffe7325c64dc",
-      "bytes": 239
-    },
-    "log.md": {
-      "sha256": "4c2082c1ef51c866d961e81033c6a25f51a27663a8da615993396fecd87756ec",
-      "bytes": 446
-    },
-    "proof.md": {
-      "sha256": "f717a63dd349faa6bcb14d2e63da8ef211c77f6bc2100f73de05b3b71af0be9a",
-      "bytes": 3074
-    },
-    "summary.json": {
-      "sha256": "eb8924a9dca414dcd639e616ae8e7ef387eaa0e109bfd0a715539810dc9f40e7",
-      "bytes": 2867
-    },
-    "verify.py": {
-      "sha256": "2973317ac5f104f7c9cc14c274e5be3a6c3da149dbc011ab0822274c7ad286e6",
-      "bytes": 5561
-    },
-    "verify.sh": {
-      "sha256": "a6fd55b65fc989dd1c5f5572ee3eea5b6b39d5e2780c192de68383ef19e636aa",
-      "bytes": 56
+      "sha256": "3e1b7343ab8b6bf6f040a87996d312d0d92c524e1e700351d8414829c9765f15",
+      "bytes": 511
     },
     "data/manifest.json": {
       "sha256": "d2e18520c3e2f0072eb59a5f925c739e6729ec998b1912fd4b858fd308784ff9",
@@ -104,9 +84,29 @@
       "sha256": "e2e54cdf53950bb7844a061a51f866d89bbf03285148e149d86ae8f01bd7a902",
       "bytes": 4396
     },
+    "log.md": {
+      "sha256": "ed49e39f8730f347f2e9aaef973fb13452629ba616df38bab1202f58d31a6933",
+      "bytes": 1041
+    },
+    "proof.md": {
+      "sha256": "ffb4fe7647a0a130153c4402ca34ecf5f2362bf4bb1ebd4bc7e28c6f67922e25",
+      "bytes": 18056
+    },
+    "summary.json": {
+      "sha256": "366d12d6924d1d019489f9d359b0613059b29fc0c5e60bb7978a5002961ef7f4",
+      "bytes": 7070
+    },
     "trace/events.jsonl": {
-      "sha256": "b55f6c48cf40be70aa062ed4b4fb5e2d12fda61a39d373f5317cbbd65269d0ad",
-      "bytes": 179
+      "sha256": "e39807c80a2089c8e8d0bc2521e28dda191dd2641641822e210c469f5b09273c",
+      "bytes": 253
+    },
+    "verify.py": {
+      "sha256": "f447dba33efba8f0db1141150c1a1ff82fcdfd41b6e5a2dccbc93f449d94f68d",
+      "bytes": 6999
+    },
+    "verify.sh": {
+      "sha256": "a6fd55b65fc989dd1c5f5572ee3eea5b6b39d5e2780c192de68383ef19e636aa",
+      "bytes": 56
     }
   }
 }

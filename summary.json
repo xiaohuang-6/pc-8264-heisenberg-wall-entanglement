@@ -2,6 +2,15 @@
   "problem_id": "PC-8264",
   "title": "Half-chain entanglement after melting a fully polarized isotropic Heisenberg wall",
   "shard_count": 16,
+  "completed_shard_count": 15,
+  "unfinished_shard_count": 1,
+  "unfinished_shards": [
+    "results_7.json.gz"
+  ],
+  "max_completed_L": 32,
+  "max_archived_L": 34,
+  "max_completed_dim": 601080390,
+  "max_archived_dim": 2333606220,
   "shard_files": [
     "results_0.json.gz",
     "results_1.json.gz",
@@ -20,12 +29,40 @@
     "results_8.json.gz",
     "results_9.json.gz"
   ],
-  "headline": "Exact half-chain entanglement evolution of melting XXZ/Heisenberg domain walls across `L=20..32` (`dim` up to `max=2333606220`): final `S_vN(t_max) in [1.2249, 1.5881]`",
+  "headline": "Exact half-chain entanglement evolution of melting XXZ/Heisenberg domain walls: 15 completed shards (L=20..32, dim <= 601080390, t_last = tmax <= 26) and 1 unfinished shard (results_7.json.gz, L=34, Delta=1, dim=2333606220, complete=false, t_last=23 of tmax=27); Delta=1 thermodynamic-limit S(t) has max |S_32-S_34| = 4.51e-5 for t <= 23 (3.31e-7 for t <= 18, 5.29e-11 floor for t <= 13)",
   "metrics": {
     "S_vN_last_range": [
       1.22490100443892,
       1.58808611705613
-    ]
+    ],
+    "L34_last_t": 23,
+    "L34_target_tmax": 27,
+    "L34_complete": false,
+    "L34_S_vN_at_23": 1.53215504302373,
+    "delta1_S_vN_at_16": {
+      "L20": 1.39758480744319,
+      "L32": 1.39330595630236,
+      "L34": 1.3933059498494
+    },
+    "delta1_max_abs_diff_L32_L34": {
+      "t_le_13": 5.28899146701178e-11,
+      "t_le_14": 1.16390008741973e-10,
+      "t_le_16": 6.45295994416983e-09,
+      "t_le_18": 3.30725479891214e-07,
+      "t_le_20": 1.01996623014244e-06,
+      "t_le_23": 4.5112534950098e-05
+    },
+    "delta1_max_abs_diff_L30_L32": {
+      "t_le_12_0": 6.41500186304711e-11,
+      "t_le_18_5": 6.5392001700193e-06,
+      "t_le_20_5": 3.23314686598852e-05,
+      "t_le_23_5": 0.000602164349220002,
+      "t_eq_24_0": 0.00164701943734991
+    },
+    "max_abs_norm_error": 6.99440505513849e-14,
+    "max_abs_energy_error": 4.79616346638068e-14,
+    "max_skipped_weight_completed": 2.597e-14,
+    "max_skipped_weight_L34": 2.351e-12
   },
   "checks": [
     {
@@ -123,6 +160,139 @@
       "kind": "last_data",
       "key": "S_vN",
       "val": 1.46652836161833
+    },
+    {
+      "fn": "results_7.json.gz",
+      "kind": "last_data",
+      "key": "t",
+      "val": 23
+    },
+    {
+      "fn": "results_7.json.gz",
+      "kind": "path",
+      "keys": [
+        "tmax"
+      ],
+      "val": 27
+    },
+    {
+      "fn": "results_7.json.gz",
+      "kind": "path",
+      "keys": [
+        "dim"
+      ],
+      "val": 2333606220
+    },
+    {
+      "fn": "results_0.json.gz",
+      "kind": "at_t",
+      "t": 16,
+      "key": "S_vN",
+      "val": 1.39758480744319
+    },
+    {
+      "fn": "results_6.json.gz",
+      "kind": "at_t",
+      "t": 16,
+      "key": "S_vN",
+      "val": 1.39330595630236
+    },
+    {
+      "fn": "results_7.json.gz",
+      "kind": "at_t",
+      "t": 16,
+      "key": "S_vN",
+      "val": 1.3933059498494
+    }
+  ],
+  "convergence_checks": [
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 13,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 5.28899146701178e-11
+    },
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 14,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 1.16390008741973e-10
+    },
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 16,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 6.45295994416983e-09
+    },
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 18,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 3.30725479891214e-07
+    },
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 20,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 1.01996623014244e-06
+    },
+    {
+      "fn_a": "results_6.json.gz",
+      "fn_b": "results_7.json.gz",
+      "t_max": 23,
+      "dt": 1,
+      "key": "S_vN",
+      "max_abs_diff": 4.5112534950098e-05
+    },
+    {
+      "fn_a": "results_5.json.gz",
+      "fn_b": "results_6.json.gz",
+      "t_max": 12.0,
+      "dt": 0.5,
+      "key": "S_vN",
+      "max_abs_diff": 6.41500186304711e-11
+    },
+    {
+      "fn_a": "results_5.json.gz",
+      "fn_b": "results_6.json.gz",
+      "t_max": 18.5,
+      "dt": 0.5,
+      "key": "S_vN",
+      "max_abs_diff": 6.5392001700193e-06
+    },
+    {
+      "fn_a": "results_5.json.gz",
+      "fn_b": "results_6.json.gz",
+      "t_max": 20.5,
+      "dt": 0.5,
+      "key": "S_vN",
+      "max_abs_diff": 3.23314686598852e-05
+    },
+    {
+      "fn_a": "results_5.json.gz",
+      "fn_b": "results_6.json.gz",
+      "t_max": 23.5,
+      "dt": 0.5,
+      "key": "S_vN",
+      "max_abs_diff": 0.000602164349220002
+    },
+    {
+      "fn_a": "results_5.json.gz",
+      "fn_b": "results_6.json.gz",
+      "t_max": 24.0,
+      "dt": 0.5,
+      "key": "S_vN",
+      "max_abs_diff": 0.00164701943734991
     }
   ]
 }

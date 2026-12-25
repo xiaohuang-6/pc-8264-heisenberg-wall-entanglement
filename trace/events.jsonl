@@ -1,1 +1,1 @@
-{"event": "verified_partial_pack", "problem_id": "PC-8264", "shards": 16, "checks": 16, "check_output_sha256": "ab28500ee6fe8561087bedc4078d73f94606c729c343df6f4133ffe7325c64dc"}
+{"event": "verified_partial_pack", "problem_id": "PC-8264", "shards": 16, "completed_shards": 15, "unfinished_shards": 1, "checks": 22, "convergence_checks": 11, "check_output_sha256": "3e1b7343ab8b6bf6f040a87996d312d0d92c524e1e700351d8414829c9765f15"}
